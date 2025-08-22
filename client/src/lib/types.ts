@@ -1,0 +1,1 @@
+export type TitleItem = { id: number; topic: string; title: string; tag: string | null; created_at: string };
